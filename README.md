@@ -12,7 +12,7 @@ I've been programming for **10 years** and hold a **B.S. in Computer Science**. 
 
 - 🌍 Based in the **US**
 - 💼 Freelance web developer since **2016**
-- 🌱 Currently learning **Python** and **Java**
+- 💻 Code in **C**, **Java**, **Python**, and **JavaScript**
 - 🤝 Open to collaborating on **open-source projects**
 - 🎨 I love **web design** and **photography**
 
@@ -22,8 +22,12 @@ I've been programming for **10 years** and hold a **B.S. in Computer Science**. 
 
 <table align="center">
   <tr>
-    <td align="center" width="170"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,jquery&theme=dark" alt="HTML, CSS, JavaScript, React, Bootstrap, jQuery" /></td>
+    <td align="center" width="170"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=c,java,python,js&theme=dark" alt="C, Java, Python, JavaScript" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,react,bootstrap,jquery&theme=dark" alt="HTML, CSS, React, Bootstrap, jQuery" /></td>
   </tr>
   <tr>
     <td align="center"><b>Backend</b></td>
@@ -39,11 +43,7 @@ I've been programming for **10 years** and hold a **B.S. in Computer Science**. 
   </tr>
   <tr>
     <td align="center"><b>Design</b></td>
-    <td><img src="https://skillicons.dev/icons?i=figma,sketch&theme=dark" alt="Figma, Sketch" /> <img height="48" src="https://cdn.simpleicons.org/canva/00C4CC" alt="Canva" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🌱 Learning</b></td>
-    <td><img src="https://skillicons.dev/icons?i=python,java&theme=dark" alt="Python, Java" /></td>
+    <td><img src="https://skillicons.dev/icons?i=figma,sketch&theme=dark" alt="Figma, Sketch" /> <img height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" alt="Canva" /></td>
   </tr>
 </table>
 
